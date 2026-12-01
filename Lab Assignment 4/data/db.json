@@ -1,0 +1,14 @@
+{
+  "users": [
+    {
+      "_id": "82624f866b58d0ca5999babd",
+      "username": "wedwe",
+      "email": "harshescapematrix2008@gmail.com",
+      "password": "$2b$10$YpyYV4RONPmVxX55JgktCuhL9irEGd2FaCxPSL0A1BmwkbsHAyjea",
+      "role": "user",
+      "createdAt": "2026-12-01T14:32:19.115Z",
+      "updatedAt": "2026-12-01T14:32:19.115Z"
+    }
+  ],
+  "notes": []
+}
